@@ -1,7 +1,7 @@
 // Custom color overrides (text, background, global).
 // Validates that explicit textColor, backgroundColor, and globalColor
 // override type-based defaults correctly.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:info_label/info_label.dart';
 
 import 'config.dart';

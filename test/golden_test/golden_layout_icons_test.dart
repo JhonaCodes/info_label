@@ -1,7 +1,7 @@
 // Layout, icons, alignment, padding, and message.
 // Validates content positioning: left/right icons, msg widget,
 // mainAxisAlignment, crossAxisAlignment, padding variations.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:info_label/info_label.dart';
 
 import 'config.dart';

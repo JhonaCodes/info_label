@@ -2,7 +2,7 @@
 // Validates that each of the 13 TypeInfoLabel values produces the
 // correct color when rendered with solid distribution (contrastLevel: 1.0).
 // Also validates that globalColor overrides type-based colors.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:info_label/info_label.dart';
 
 import 'config.dart';

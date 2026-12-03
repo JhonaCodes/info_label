@@ -1,7 +1,7 @@
 // Hover state visual comparison.
 // Shows normal and hover states side-by-side. Hover is simulated by
 // applying the hover color directly as backgroundColor.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:info_label/info_label.dart';
 
 import 'config.dart';

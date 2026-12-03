@@ -1,7 +1,7 @@
 // Border color and visibility.
 // Validates border rendering with different colors,
 // transparent borders, and type-based borders.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:info_label/info_label.dart';
 
 import 'config.dart';

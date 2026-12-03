@@ -1,5 +1,10 @@
 # info_label
 
+## Version 2.1.0
+- Flutter 3.50: replaced the deprecated `package:flutter/material.dart` imports with `package:material_ui/material_ui.dart`, now a direct dependency.
+- Requires Dart `^3.14.0` and Flutter `>=3.50.0`. Older toolchains keep resolving 2.0.1.
+- Dev dependencies: `flutter_lints ^6.0.0`, `alchemist ^0.15.0`; applied `dart fix`.
+
 ## Version 2.0.1
 - Fix golden images in pub.dev — use absolute GitHub raw URLs.
 

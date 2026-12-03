@@ -21,7 +21,7 @@
 ///   overlayText: "3",
 /// )
 /// ```
-library info_label;
+library;
 
 export 'package:info_label/src/ui/info_label_widget.dart';
 

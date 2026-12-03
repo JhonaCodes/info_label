@@ -1,6 +1,6 @@
 // Overlay indicator — 4 modes: dot, badge, text-only, badge with border.
 // Also tests: adaptive pill shape for multi-char text, positions, contexts.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:info_label/info_label.dart';
 
 import 'config.dart';

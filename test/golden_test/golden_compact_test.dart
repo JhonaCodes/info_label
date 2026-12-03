@@ -2,7 +2,7 @@
 // Validates fixed-size square label rendering: text centering,
 // auto-scaling for long text, different sizes, titleWidget fallback,
 // corner radius in compact, and type color in compact.
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:info_label/info_label.dart';
 
 import 'config.dart';
